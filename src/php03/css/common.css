@@ -1,0 +1,17 @@
+.header{
+    background: black;
+}
+
+.header__inner{
+    margin: 0 auto;
+    padding: 20px 15px;
+    max-width: 1230px;
+}
+
+.header__logo{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 24px;
+    /*header__innerは中央揃えだが、ロゴ自体には中央揃え（text-align:center）の指示が出ていないため、左端にそのまま張り付いて表示される*/
+}

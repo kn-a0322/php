@@ -1,0 +1,67 @@
+.quiz__content{
+    margin: 0 auto;
+    padding: 60px 15px;
+    max-width: 1230px;
+}
+
+.question{
+    width: 550px;/*divはブロック要素なので、本来は設定しなければ親要素の横幅いっぱいに広がろうとする*/
+    margin: 0 auto;
+    padding: 10px 20px;
+    border-radius: 3px;
+    background: black;
+    text-align: center;
+}
+
+.question__text{
+    color: white;
+    text-align: left;/*親要素のtext-align:centerを打ち消し、テキストを左揃えにする*/
+}
+
+.quiz-form{
+    margin: 0 auto;
+    padding-top: 20px;
+    width: 550px;
+    text-align: center;
+}
+
+.quiz-form__item{
+    margin-bottom: 30px;
+}
+
+.quiz-form__group{
+    margin-bottom: 5px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+}
+
+.quiz-form__radio{
+    display: none;
+}
+
+.quiz-form__radio:checked+label{
+    background: #ddd;
+    /*ラジオボタンのデザインを、ユーザーが選択した時にだけ変更する*/
+}
+
+.quiz-form__label{
+    display: block;
+    padding: 20px;
+    width: 100%;/*.quiz-formで設定した550pxに合わせる*/
+    cursor: pointer;
+}
+
+.quiz-form__button{
+    width: 550px;
+}
+
+.quiz-form__button-submit{
+    padding: 10px;
+    width: 100%;
+    height: 50px;
+    border: none;
+    border-radius: 3px;
+    background: #000;
+    color: #fff;
+    cursor: pointer;
+}

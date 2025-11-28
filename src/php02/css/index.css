@@ -1,0 +1,44 @@
+.search-form__content{ /*日本と〜のh２の部分*/
+    margin: 0 auto;
+    padding: 60px 15px;
+    max-width: 1230px;/*指定した幅を上限とし、それより画面が狭い場合は、親要素の幅に合わせて柔軟に縮小*/
+}
+
+.search-form__content-title{
+    text-align: center;
+}
+
+.search-form{
+    display: flex;/*search-form__itemとsearch-form__buttonそれぞれの子要素を横並びにするため*/
+    justify-content: center;/*水平方向に中央へ*/
+}
+
+.search-form__item{
+    padding:0 5px;
+    width: 300px;
+}
+
+.search-form__item-select{
+    padding: 10px;
+    width: 100%; /*300pxの幅いっぱいに広がりなさい。selectタグはインライン要素のため、何も指定しなければ中に入っているテキスト分の幅しか広がらない*/
+    height: 40px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    appearance: none;/*noneにすることで、ブラウザが自動で適用する標準的なデザインを無効にし、cssで要素を自由にデザインできる*/
+}
+
+.search-form__button{
+    padding: 0 5px;
+    width: 120px;/**/
+}
+
+.search-form__button-submit{
+    padding: 10px;
+    width: 100%; /**/
+    height: 40px;
+    border: none;/*buttonの既存デザインボーダーを無効*/
+    border-radius: 3px;
+    background: #000;
+    color: #fff;
+    cursor: pointer;
+}
